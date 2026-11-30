@@ -213,7 +213,7 @@ timeline
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nomannafees&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/00D9FF/nomannafees" alt="Contribution chart" width="100%"/>
 
 </div>
 
@@ -221,7 +221,9 @@ timeline
 
 ### 🏆 Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=nomannafees&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="Trophies"/>
+<img src="https://img.shields.io/github/followers/nomannafees?style=for-the-badge&logo=github&color=2C5364" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/nomannafees?style=for-the-badge&logo=github&color=2C5364" alt="Stars"/>
+<img src="https://img.shields.io/github/languages/count/nomannafees?style=for-the-badge&logo=github&color=2C5364" alt="Languages"/>
 
 </div>
 
